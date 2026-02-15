@@ -3,24 +3,17 @@ import { Space_Mono, Inter } from 'next/font/google'
 
 import './globals.css'
 
-const spaceMono = Space_Mono({
-  subsets: ['latin'],
-  weight: ['400', '700'],
-  variable: '--font-space-mono',
-})
-
-const inter = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
-})
+const _spaceMono = Space_Mono({ weight: ['400', '700'], subsets: ['latin'], variable: '--font-space-mono' })
+const _inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
-  title: 'EMPATHEIA -- AI Companion',
-  description: 'An empathetic AI companion that sees, listens, and understands.',
+  title: 'Tetris',
+  description: 'A modern Tetris game for web and mobile',
 }
 
 export const viewport: Viewport = {
-  themeColor: '#0a0a0a',
+  themeColor: '#0a0e14',
+  userScalable: false,
 }
 
 export default function RootLayout({
@@ -29,8 +22,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${spaceMono.variable} ${inter.variable}`}>
-      <body className="font-mono antialiased">{children}</body>
+    <html lang="en">
+      <body className={`${_spaceMono.variable} ${_inter.variable} font-mono antialiased`}>{children}</body>
     </html>
   )
 }
