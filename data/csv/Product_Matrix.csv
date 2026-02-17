@@ -1,0 +1,97 @@
+category,material,size,connection,pressure_rating,part_number,description,base_price
+Gate Valve,Bronze,0.5,Threaded,150,GV-BZ-050-THR-150,Bronze Gate Valve 1/2" Threaded 150#,85.00
+Gate Valve,Bronze,0.75,Threaded,150,GV-BZ-075-THR-150,Bronze Gate Valve 3/4" Threaded 150#,95.00
+Gate Valve,Bronze,1,Threaded,150,GV-BZ-100-THR-150,Bronze Gate Valve 1" Threaded 150#,110.00
+Gate Valve,Bronze,1.5,Threaded,150,GV-BZ-150-THR-150,Bronze Gate Valve 1-1/2" Threaded 150#,145.00
+Gate Valve,Bronze,2,Threaded,150,GV-BZ-200-THR-150,Bronze Gate Valve 2" Threaded 150#,175.00
+Gate Valve,Bronze,0.5,Threaded,300,GV-BZ-050-THR-300,Bronze Gate Valve 1/2" Threaded 300#,120.00
+Gate Valve,Bronze,0.75,Threaded,300,GV-BZ-075-THR-300,Bronze Gate Valve 3/4" Threaded 300#,135.00
+Gate Valve,Bronze,1,Threaded,300,GV-BZ-100-THR-300,Bronze Gate Valve 1" Threaded 300#,155.00
+Gate Valve,Bronze,1.5,Threaded,300,GV-BZ-150-THR-300,Bronze Gate Valve 1-1/2" Threaded 300#,195.00
+Gate Valve,Bronze,2,Threaded,300,GV-BZ-200-THR-300,Bronze Gate Valve 2" Threaded 300#,230.00
+Gate Valve,Cast Iron,1,Flanged,150,GV-CI-100-FLG-150,Cast Iron Gate Valve 1" Flanged 150#,135.00
+Gate Valve,Cast Iron,1.5,Flanged,150,GV-CI-150-FLG-150,Cast Iron Gate Valve 1-1/2" Flanged 150#,165.00
+Gate Valve,Cast Iron,2,Flanged,150,GV-CI-200-FLG-150,Cast Iron Gate Valve 2" Flanged 150#,195.00
+Gate Valve,Cast Iron,3,Flanged,150,GV-CI-300-FLG-150,Cast Iron Gate Valve 3" Flanged 150#,285.00
+Gate Valve,Cast Iron,4,Flanged,150,GV-CI-400-FLG-150,Cast Iron Gate Valve 4" Flanged 150#,395.00
+Gate Valve,Cast Iron,2,Flanged,300,GV-CI-200-FLG-300,Cast Iron Gate Valve 2" Flanged 300#,265.00
+Gate Valve,Cast Iron,3,Flanged,300,GV-CI-300-FLG-300,Cast Iron Gate Valve 3" Flanged 300#,385.00
+Gate Valve,Cast Iron,4,Flanged,300,GV-CI-400-FLG-300,Cast Iron Gate Valve 4" Flanged 300#,525.00
+Gate Valve,Stainless Steel,0.5,Threaded,150,GV-SS-050-THR-150,Stainless Steel Gate Valve 1/2" Threaded 150#,165.00
+Gate Valve,Stainless Steel,0.75,Threaded,150,GV-SS-075-THR-150,Stainless Steel Gate Valve 3/4" Threaded 150#,185.00
+Gate Valve,Stainless Steel,1,Threaded,150,GV-SS-100-THR-150,Stainless Steel Gate Valve 1" Threaded 150#,215.00
+Gate Valve,Stainless Steel,1.5,Threaded,150,GV-SS-150-THR-150,Stainless Steel Gate Valve 1-1/2" Threaded 150#,275.00
+Gate Valve,Stainless Steel,2,Threaded,150,GV-SS-200-THR-150,Stainless Steel Gate Valve 2" Threaded 150#,340.00
+Gate Valve,Stainless Steel,1,Flanged,300,GV-SS-100-FLG-300,Stainless Steel Gate Valve 1" Flanged 300#,385.00
+Gate Valve,Stainless Steel,1.5,Flanged,300,GV-SS-150-FLG-300,Stainless Steel Gate Valve 1-1/2" Flanged 300#,465.00
+Gate Valve,Stainless Steel,2,Flanged,300,GV-SS-200-FLG-300,Stainless Steel Gate Valve 2" Flanged 300#,545.00
+Gate Valve,Stainless Steel,3,Flanged,300,GV-SS-300-FLG-300,Stainless Steel Gate Valve 3" Flanged 300#,725.00
+Gate Valve,Stainless Steel,4,Flanged,300,GV-SS-400-FLG-300,Stainless Steel Gate Valve 4" Flanged 300#,950.00
+Gate Valve,Stainless Steel,0.5,Socket Weld,600,GV-SS-050-SW-600,Stainless Steel Gate Valve 1/2" Socket Weld 600#,425.00
+Gate Valve,Stainless Steel,0.75,Socket Weld,600,GV-SS-075-SW-600,Stainless Steel Gate Valve 3/4" Socket Weld 600#,485.00
+Gate Valve,Stainless Steel,1,Socket Weld,600,GV-SS-100-SW-600,Stainless Steel Gate Valve 1" Socket Weld 600#,565.00
+Gate Valve,Stainless Steel,1.5,Socket Weld,600,GV-SS-150-SW-600,Stainless Steel Gate Valve 1-1/2" Socket Weld 600#,685.00
+Gate Valve,Stainless Steel,2,Socket Weld,600,GV-SS-200-SW-600,Stainless Steel Gate Valve 2" Socket Weld 600#,825.00
+Gate Valve,Carbon Steel,1,Flanged,150,GV-CS-100-FLG-150,Carbon Steel Gate Valve 1" Flanged 150#,155.00
+Gate Valve,Carbon Steel,1.5,Flanged,150,GV-CS-150-FLG-150,Carbon Steel Gate Valve 1-1/2" Flanged 150#,195.00
+Gate Valve,Carbon Steel,2,Flanged,150,GV-CS-200-FLG-150,Carbon Steel Gate Valve 2" Flanged 150#,235.00
+Gate Valve,Carbon Steel,3,Flanged,150,GV-CS-300-FLG-150,Carbon Steel Gate Valve 3" Flanged 150#,345.00
+Gate Valve,Carbon Steel,4,Flanged,150,GV-CS-400-FLG-150,Carbon Steel Gate Valve 4" Flanged 150#,475.00
+Gate Valve,Carbon Steel,1,Flanged,300,GV-CS-100-FLG-300,Carbon Steel Gate Valve 1" Flanged 300#,225.00
+Gate Valve,Carbon Steel,1.5,Flanged,300,GV-CS-150-FLG-300,Carbon Steel Gate Valve 1-1/2" Flanged 300#,285.00
+Gate Valve,Carbon Steel,2,Flanged,300,GV-CS-200-FLG-300,Carbon Steel Gate Valve 2" Flanged 300#,345.00
+Gate Valve,Carbon Steel,3,Flanged,300,GV-CS-300-FLG-300,Carbon Steel Gate Valve 3" Flanged 300#,495.00
+Gate Valve,Carbon Steel,4,Flanged,300,GV-CS-400-FLG-300,Carbon Steel Gate Valve 4" Flanged 300#,675.00
+Gate Valve,Carbon Steel,0.5,Socket Weld,600,GV-CS-050-SW-600,Carbon Steel Gate Valve 1/2" Socket Weld 600#,295.00
+Gate Valve,Carbon Steel,0.75,Socket Weld,600,GV-CS-075-SW-600,Carbon Steel Gate Valve 3/4" Socket Weld 600#,345.00
+Gate Valve,Carbon Steel,1,Socket Weld,600,GV-CS-100-SW-600,Carbon Steel Gate Valve 1" Socket Weld 600#,415.00
+Gate Valve,Carbon Steel,1.5,Socket Weld,600,GV-CS-150-SW-600,Carbon Steel Gate Valve 1-1/2" Socket Weld 600#,515.00
+Gate Valve,Carbon Steel,2,Socket Weld,600,GV-CS-200-SW-600,Carbon Steel Gate Valve 2" Socket Weld 600#,635.00
+Globe Valve,Bronze,0.5,Threaded,150,GLV-BZ-050-THR-150,Bronze Globe Valve 1/2" Threaded 150#,95.00
+Globe Valve,Bronze,0.75,Threaded,150,GLV-BZ-075-THR-150,Bronze Globe Valve 3/4" Threaded 150#,105.00
+Globe Valve,Bronze,1,Threaded,150,GLV-BZ-100-THR-150,Bronze Globe Valve 1" Threaded 150#,125.00
+Globe Valve,Bronze,1.5,Threaded,150,GLV-BZ-150-THR-150,Bronze Globe Valve 1-1/2" Threaded 150#,165.00
+Globe Valve,Bronze,2,Threaded,150,GLV-BZ-200-THR-150,Bronze Globe Valve 2" Threaded 150#,195.00
+Globe Valve,Stainless Steel,0.5,Threaded,150,GLV-SS-050-THR-150,Stainless Steel Globe Valve 1/2" Threaded 150#,185.00
+Globe Valve,Stainless Steel,0.75,Threaded,150,GLV-SS-075-THR-150,Stainless Steel Globe Valve 3/4" Threaded 150#,205.00
+Globe Valve,Stainless Steel,1,Threaded,150,GLV-SS-100-THR-150,Stainless Steel Globe Valve 1" Threaded 150#,235.00
+Globe Valve,Stainless Steel,1.5,Threaded,150,GLV-SS-150-THR-150,Stainless Steel Globe Valve 1-1/2" Threaded 150#,295.00
+Globe Valve,Stainless Steel,2,Threaded,150,GLV-SS-200-THR-150,Stainless Steel Globe Valve 2" Threaded 150#,365.00
+Globe Valve,Stainless Steel,1,Flanged,300,GLV-SS-100-FLG-300,Stainless Steel Globe Valve 1" Flanged 300#,415.00
+Globe Valve,Stainless Steel,1.5,Flanged,300,GLV-SS-150-FLG-300,Stainless Steel Globe Valve 1-1/2" Flanged 300#,495.00
+Globe Valve,Stainless Steel,2,Flanged,300,GLV-SS-200-FLG-300,Stainless Steel Globe Valve 2" Flanged 300#,585.00
+Globe Valve,Stainless Steel,3,Flanged,300,GLV-SS-300-FLG-300,Stainless Steel Globe Valve 3" Flanged 300#,765.00
+Globe Valve,Carbon Steel,1,Flanged,150,GLV-CS-100-FLG-150,Carbon Steel Globe Valve 1" Flanged 150#,175.00
+Globe Valve,Carbon Steel,1.5,Flanged,150,GLV-CS-150-FLG-150,Carbon Steel Globe Valve 1-1/2" Flanged 150#,215.00
+Globe Valve,Carbon Steel,2,Flanged,150,GLV-CS-200-FLG-150,Carbon Steel Globe Valve 2" Flanged 150#,265.00
+Globe Valve,Carbon Steel,3,Flanged,150,GLV-CS-300-FLG-150,Carbon Steel Globe Valve 3" Flanged 150#,385.00
+Globe Valve,Carbon Steel,4,Flanged,150,GLV-CS-400-FLG-150,Carbon Steel Globe Valve 4" Flanged 150#,525.00
+Globe Valve,Carbon Steel,1,Flanged,300,GLV-CS-100-FLG-300,Carbon Steel Globe Valve 1" Flanged 300#,255.00
+Globe Valve,Carbon Steel,1.5,Flanged,300,GLV-CS-150-FLG-300,Carbon Steel Globe Valve 1-1/2" Flanged 300#,315.00
+Globe Valve,Carbon Steel,2,Flanged,300,GLV-CS-200-FLG-300,Carbon Steel Globe Valve 2" Flanged 300#,385.00
+Globe Valve,Carbon Steel,3,Flanged,300,GLV-CS-300-FLG-300,Carbon Steel Globe Valve 3" Flanged 300#,545.00
+Globe Valve,Carbon Steel,4,Flanged,300,GLV-CS-400-FLG-300,Carbon Steel Globe Valve 4" Flanged 300#,735.00
+Check Valve,Bronze,0.5,Threaded,150,CV-BZ-050-THR-150,Bronze Check Valve 1/2" Threaded 150#,75.00
+Check Valve,Bronze,0.75,Threaded,150,CV-BZ-075-THR-150,Bronze Check Valve 3/4" Threaded 150#,85.00
+Check Valve,Bronze,1,Threaded,150,CV-BZ-100-THR-150,Bronze Check Valve 1" Threaded 150#,100.00
+Check Valve,Bronze,1.5,Threaded,150,CV-BZ-150-THR-150,Bronze Check Valve 1-1/2" Threaded 150#,130.00
+Check Valve,Bronze,2,Threaded,150,CV-BZ-200-THR-150,Bronze Check Valve 2" Threaded 150#,160.00
+Check Valve,Cast Iron,2,Flanged,150,CV-CI-200-FLG-150,Cast Iron Check Valve 2" Flanged 150#,175.00
+Check Valve,Cast Iron,3,Flanged,150,CV-CI-300-FLG-150,Cast Iron Check Valve 3" Flanged 150#,255.00
+Check Valve,Cast Iron,4,Flanged,150,CV-CI-400-FLG-150,Cast Iron Check Valve 4" Flanged 150#,355.00
+Check Valve,Stainless Steel,0.5,Threaded,150,CV-SS-050-THR-150,Stainless Steel Check Valve 1/2" Threaded 150#,155.00
+Check Valve,Stainless Steel,0.75,Threaded,150,CV-SS-075-THR-150,Stainless Steel Check Valve 3/4" Threaded 150#,175.00
+Check Valve,Stainless Steel,1,Threaded,150,CV-SS-100-THR-150,Stainless Steel Check Valve 1" Threaded 150#,205.00
+Check Valve,Stainless Steel,1.5,Threaded,150,CV-SS-150-THR-150,Stainless Steel Check Valve 1-1/2" Threaded 150#,265.00
+Check Valve,Stainless Steel,2,Threaded,150,CV-SS-200-THR-150,Stainless Steel Check Valve 2" Threaded 150#,325.00
+Check Valve,Stainless Steel,1,Flanged,300,CV-SS-100-FLG-300,Stainless Steel Check Valve 1" Flanged 300#,365.00
+Check Valve,Stainless Steel,2,Flanged,300,CV-SS-200-FLG-300,Stainless Steel Check Valve 2" Flanged 300#,495.00
+Check Valve,Stainless Steel,3,Flanged,300,CV-SS-300-FLG-300,Stainless Steel Check Valve 3" Flanged 300#,665.00
+Check Valve,Carbon Steel,1,Flanged,150,CV-CS-100-FLG-150,Carbon Steel Check Valve 1" Flanged 150#,145.00
+Check Valve,Carbon Steel,2,Flanged,150,CV-CS-200-FLG-150,Carbon Steel Check Valve 2" Flanged 150#,215.00
+Check Valve,Carbon Steel,3,Flanged,150,CV-CS-300-FLG-150,Carbon Steel Check Valve 3" Flanged 150#,315.00
+Check Valve,Carbon Steel,4,Flanged,150,CV-CS-400-FLG-150,Carbon Steel Check Valve 4" Flanged 150#,435.00
+Check Valve,Carbon Steel,1,Flanged,300,CV-CS-100-FLG-300,Carbon Steel Check Valve 1" Flanged 300#,215.00
+Check Valve,Carbon Steel,2,Flanged,300,CV-CS-200-FLG-300,Carbon Steel Check Valve 2" Flanged 300#,315.00
+Check Valve,Carbon Steel,3,Flanged,300,CV-CS-300-FLG-300,Carbon Steel Check Valve 3" Flanged 300#,455.00
+Check Valve,Carbon Steel,4,Flanged,300,CV-CS-400-FLG-300,Carbon Steel Check Valve 4" Flanged 300#,625.00

@@ -1,0 +1,6 @@
+attribute,display_name,step_order,group
+category,Product Type,1,main
+material,Material,2,specification
+size,Size,3,specification
+connection,Connection Type,4,specification
+pressure_rating,Pressure Class,5,specification
